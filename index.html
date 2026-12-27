@@ -133,16 +133,11 @@
         <h2>Contact Me</h2>
         <p class="section-desc">Feel free to reach out to me directly at <strong>geuvaraalbasheer@gmail.com</strong> or use the form below.</p>
         <div class="contact-form-container">
-            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-                <!-- Hidden trap field: people never see it, spam bots fill it -->
-                <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-                <div class="input-group">
-                    <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" maxlength="100" required>
-                    <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" maxlength="150" required>
-                </div>
-                <input type="text" name="subject" placeholder="Your Subject" aria-label="Your Subject" maxlength="150" required class="full-width">
-                <textarea name="message" placeholder="Your Message" aria-label="Your Message" rows="6" maxlength="3000" required class="full-width"></textarea>
-                <button type="submit" class="btn primary full-width">Send Message</button>
+            <form id="contact-form">
+                <input type="text" id="c-name" placeholder="Your Name" aria-label="Your Name" maxlength="100" required class="full-width">
+                <input type="text" id="c-subject" placeholder="Your Subject" aria-label="Your Subject" maxlength="150" required class="full-width">
+                <textarea id="c-message" placeholder="Your Message" aria-label="Your Message" rows="6" maxlength="1500" required class="full-width"></textarea>
+                <button type="submit" class="btn primary full-width">Send with Gmail</button>
             </form>
         </div>
     </section>
