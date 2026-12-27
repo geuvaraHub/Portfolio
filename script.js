@@ -55,5 +55,5 @@ document.getElementById("contact-form").addEventListener("submit", (event) => {
         "&su=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(message + "\n\nFrom: " + name);
 
-    window.open(url, "_blank", "noopener");
+    window.location.href = url;
 });
