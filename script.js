@@ -41,19 +41,3 @@ menuBtn.addEventListener("click", () => {
 navLinks.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => setMenu(false));
 });
-
-// Contact form: open a Gmail draft with the typed details
-document.getElementById("contact-form").addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const name = document.getElementById("c-name").value.trim();
-    const subject = document.getElementById("c-subject").value.trim();
-    const message = document.getElementById("c-message").value.trim();
-
-    const url = "https://mail.google.com/mail/?view=cm&fs=1" +
-        "&to=geuvaraalbasheer@gmail.com" +
-        "&su=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(message + "\n\nFrom: " + name);
-
-    window.location.href = url;
-});
