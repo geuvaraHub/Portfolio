@@ -9,20 +9,22 @@
     <title>J.B</title>
 </head>
 <body>
-    
+
     <header class="header">
         <a href="#home" id="myname">Jevara Albashir</a>
         <nav class="navbar">
-            <a href="#home">Home</a>
-            <a href="#about">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#hobbies">Hobbies</a>
-            <a href="#contact">Contact Me</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#prizes">Prizes</a>
+                <a href="#contact">Contact Me</a>
+            </div>
             <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌙</button>
+            <button id="menu-toggle" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
         </nav>
     </header>
 
-   
     <section id="home" class="home">
         <div class="overlay"></div>
         <div class="homeContent">
@@ -31,49 +33,39 @@
             <p>A <span class="coloredtext">Computer Engineering graduate</span> from the University of Jordan.<br>Interested in many tech fields including: <span class="coloredtext">Game Development</span>, <span class="coloredtext">AI</span>, and <span class="coloredtext">Cyber Security</span>.</p>
             <div class="action-btns">
                 <a href="#contact" class="btn primary">Contact Me</a>
-               
+                <a href="assets/Jefara_AlbashirCV.pdf" class="btn secondary" download>Download CV</a>
             </div>
         </div>
     </section>
 
-    
     <section id="about" class="skills">
         <h2>Skills</h2>
         <p class="section-desc">Here are the core technical domains and toolsets I work with.</p>
         <div class="skills-grid">
-            
-           
             <div class="skill-card">
                 <h3>🌐 Web Development</h3>
                 <p><strong>Core:</strong> HTML, CSS, JavaScript </p>
                 <p><strong>Backend & Database:</strong> Node.js, Express.js, MongoDB</p>
                 <p><strong>Tools & Workflows:</strong> REST APIs, Git & GitHub</p>
             </div>
-
-          
             <div class="skill-card">
                 <h3>🛡️ Cybersecurity</h3>
                 <p><strong>Systems:</strong> Linux Fundamentals, Bash Scripting</p>
                 <p><strong>Networks:</strong> TCP/IP, DNS, OSI Model, Network Protocols</p>
                 <p><strong>Security Concepts:</strong> Web Security Basics </p>
             </div>
-
-        
             <div class="skill-card">
                 <h3>🤖 AI & Machine Learning</h3>
                 <p><strong>Core Language:</strong> Python</p>
                 <p><strong>Data & Computation:</strong> NumPy, Pandas, Data Preprocessing</p>
                 <p><strong>Frameworks & Architectures:</strong> PyTorch, Scikit-Learn, AI Agent Workflows</p>
             </div>
-
-          
             <div class="skill-card">
                 <h3>🎮 Game Development</h3>
                 <p><strong>Engine & Language:</strong> Unity, C#</p>
                 <p><strong>Mechanics:</strong> 2D/3D Physics, Gameplay Logic, Input Systems</p>
                 <p><strong>Development:</strong> Component Architecture, UI & State Management</p>
             </div>
-
         </div>
     </section>
 
@@ -81,8 +73,6 @@
         <h2>My Projects</h2>
         <p class="section-desc">A selection of my recent work and what I learned from them.</p>
         <div class="projects-grid">
-            
-           
             <div class="project-card">
                 <div class="project-info">
                     <h4>Git & Linux</h4>
@@ -92,8 +82,6 @@
                     <a href="https://github.com/geuvaraHub/discovery-web-piscine.git" target="_blank" class="project-link">🔗 View Project</a>
                 </div>
             </div>
-
-       
             <div class="project-card">
                 <div class="project-info">
                     <h4>HTML Foundations</h4>
@@ -103,8 +91,6 @@
                     <a href="https://github.com/geuvaraHub/HTML.git" target="_blank" class="project-link">🔗 View Project</a>
                 </div>
             </div>
-          
-       
             <div class="project-card">
                 <div class="project-info">
                     <h4>CSS Styling</h4>
@@ -114,7 +100,6 @@
                     <a href="https://github.com/geuvaraHub/CSS.git" target="_blank" class="project-link">🔗 View Project</a>
                 </div>
             </div>
-            
             <div class="project-card">
                 <div class="project-info">
                     <h4>JavaScript Logic</h4>
@@ -124,42 +109,39 @@
                     <a href="https://github.com/geuvaraHub/JavaScript.git" target="_blank" class="project-link">🔗 View Project</a>
                 </div>
             </div>
-
         </div>
     </section>
 
-    
-    <section id="hobbies" class="hobbies">
-        <h2>My Hobbies</h2>
-        <p class="section-desc">When I'm not coding, here is what I love to do.</p>
+    <section id="prizes" class="hobbies">
+        <h2>Prizes</h2>
+        <p class="section-desc">Awards for my work in game development and research.</p>
         <div class="hobbies-grid">
             <div class="hobby-card">
-                <h3>📚 Reading</h3>
-                <p>I am interested in reading history, economics, and novels. I particularly enjoy horror and thriller fiction, such as Nick Cutter's <em>The Troop</em>.</p>
+                <h3>🏆 Integrity and Anti-Corruption Hackathon</h3>
+                <p><strong>3rd Place, Game Development, 2023</strong></p>
+                <p>Built <em>Pass or Pass</em>, a 3D choice-driven game about real-life workplace situations, where the player's decisions shape the story. Held with the Jordan Integrity and Anti-Corruption Commission.</p>
             </div>
             <div class="hobby-card">
-                <h3>✍️ Writing</h3>
-                <p>I hold a diploma in screenwriting from the Institute of Fine Arts under the Ministry of Culture in Jordan.</p>
-            </div>
-            <div class="hobby-card">
-                <h3>🎮 Gaming</h3>
-                <p>I like strategic games like Dota 2, League of Legends, and Mobile Legends. I also enjoy casual sessions of GTA San Andreas on mobile and diving into replay parsing for Rocket League.</p>
+                <h3>🔬 Scientific Research Prize for Universities</h3>
+                <p><strong>3rd Place</strong></p>
+                <p>Authored research titled “Reflections of the US–China Competition in Advanced AI Chips on the Strategies of the UAE and Saudi Arabia (2022–2026).”</p>
             </div>
         </div>
     </section>
 
-  
     <section id="contact" class="contact">
         <h2>Contact Me</h2>
         <p class="section-desc">Feel free to reach out to me directly at <strong>geuvaraalbasheer@gmail.com</strong> or use the form below.</p>
         <div class="contact-form-container">
-            <form action="#" method="POST">
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <!-- Hidden trap field: people never see it, spam bots fill it -->
+                <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
                 <div class="input-group">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" maxlength="100" required>
+                    <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" maxlength="150" required>
                 </div>
-                <input type="text" placeholder="Your Subject" required class="full-width">
-                <textarea placeholder="Your Message" rows="6" required class="full-width"></textarea>
+                <input type="text" name="subject" placeholder="Your Subject" aria-label="Your Subject" maxlength="150" required class="full-width">
+                <textarea name="message" placeholder="Your Message" aria-label="Your Message" rows="6" maxlength="3000" required class="full-width"></textarea>
                 <button type="submit" class="btn primary full-width">Send Message</button>
             </form>
         </div>
