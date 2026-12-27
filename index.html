@@ -139,7 +139,22 @@
                 <textarea id="c-message" placeholder="Your Message" aria-label="Your Message" rows="6" maxlength="1500" required class="full-width"></textarea>
                 <button type="submit" class="btn primary full-width">Send with Gmail</button>
             </form>
+            <a id="mail-fallback" target="_blank" rel="noopener" hidden>Gmail didn’t open? Click here.</a>
         </div>
     </section>
+    <script>
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const get = (id) => encodeURIComponent(document.getElementById(id).value.trim());
+        const url = "https://mail.google.com/mail/?view=cm&fs=1&to=geuvaraalbasheer@gmail.com" +
+            "&su=" + get("c-subject") +
+            "&body=" + get("c-message") + "%0A%0AFrom%3A%20" + get("c-name");
+
+        const link = document.getElementById("mail-fallback");
+        link.href = url;
+        link.hidden = false;
+        window.open(url, "_blank");
+    });
+    </script>
 </body>
 </html>
